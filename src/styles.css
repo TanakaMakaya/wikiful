@@ -1,1 +1,19 @@
 /* You can add global styles to this file, and also import other style files */
+
+@import "tailwindcss";
+
+/* Optional: smooth scrolling & global reset */
+html, body {
+  @apply bg-background;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Prevent text selection on icons/buttons */
+.noselect {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
